@@ -6,10 +6,6 @@ public class stackUsingQueue2 {
 
     Queue<Integer> q = new LinkedList<>();
 
-    public MyStack() {
-
-    }
-
     public void push(int x) {
         if (q.size() == 0) {
             q.add(x);
